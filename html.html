@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаборатория природных артефактов</title>
+  <link rel="stylesheet" href="css.css">
+  <script src="js.js" defer></script>
+</head>
+<body id="top">
+
+  <header class="header">
+    <a class="logo" href="#top">F & B</a>
+
+    <button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-menu">
+      <span class="menu-toggle__label">Меню</span>
+    </button>
+
+    <nav class="nav" id="main-menu" data-menu aria-label="Основная навигация">
+      <a href="#catalog">Каталог</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#about">О лаборатории</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Поиск">Поиск</button>
+      <button class="icon-btn" type="button" aria-label="Войти">Войти</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <h1 class="hero-title">Крупнейшая коллекция природных артефактов</h1>
+        <p class="hero-text">Являясь всего лишь частью общей картины, интерактивные прототипы, которые представляют собой яркий пример европейского типа политической и социальной культуры.</p>
+        <a class="button button--accent" href="#catalog">Исследовать <span>→</span></a>
+      </div>
+    </section>
+
+
+    <section class="section cards-section" id="catalog">
+      <div class="container">
+        <div class="cards-grid" data-slider>
+          <div class="slide-group" data-slide>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/1.1.png" alt="Растение"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 1 (plant)</h3>
+                <p class="card-text">Имеется спорная точка зрения, гласящая примерно следующее: активно развивающиеся страны третьего мира своевременно верифицированы.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/1.2.png" alt="Цветок"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 2 (flower)</h3>
+                <p class="card-text">Прежде всего, синтетическое тестирование влечет за собой процесс внедрения и модернизации условий.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/3.1.png" alt="Лист"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 3 (leaf)</h3>
+                <p class="card-text">Лишь непосредственные участники прогресса неоднозначны и будут в равной степени предоставлены сами себе для работы.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/4.1.png" alt="Дерево"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 4 (wood)</h3>
+                <p class="card-text">Базовый вектор развития не дает нам иного выбора, кроме определения новых предложений.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+          </div>
+
+
+          <div class="slide-group" data-slide hidden>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/51.png" alt="Растение"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 5 (flower)</h3>
+                <p class="card-text">Имеется спорная точка зрения, гласящая примерно следующее: активно развивающиеся страны третьего мира своевременно верифицированы.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/52.png" alt="Цветок"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 6 (flower)</h3>
+                <p class="card-text">Прежде всего, синтетическое тестирование влечет за собой процесс внедрения и модернизации условий.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/53.png" alt="Лист"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 7 (flower)</h3>
+                <p class="card-text">Лишь непосредственные участники прогресса неоднозначны и будут в равной степени предоставлены сами себе для работы.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/54.png" alt="Дерево"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 8 (flower)</h3>
+                <p class="card-text">Базовый вектор развития не дает нам иного выбора, кроме определения новых предложений.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+          </div>
+
+
+          <div class="slide-group" data-slide hidden>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/61.png" alt="Растение"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 9 (plant)</h3>
+                <p class="card-text">Имеется спорная точка зрения, гласящая примерно следующее: активно развивающиеся страны третьего мира своевременно верифицированы.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/62.png" alt="Цветок"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 10 (plant)</h3>
+                <p class="card-text">Прежде всего, синтетическое тестирование влечет за собой процесс внедрения и модернизации условий.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/63.png" alt="Лист"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 11 (plant)</h3>
+                <p class="card-text">Лишь непосредственные участники прогресса неоднозначны и будут в равной степени предоставлены сами себе для работы.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img-wrapper"><img class="card-img" src="image/64.png" alt="Дерево"></div>
+              <div class="card-body">
+                <h3 class="card-title">Fig. 12 (plant)</h3>
+                <p class="card-text">Базовый вектор развития не дает нам иного выбора, кроме определения новых предложений.</p>
+                <button class="button button--outline" type="button" data-modal-open>Подробнее</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+
+        <div class="slider-controls">
+          <button class="slider-btn" type="button" data-slider-prev aria-label="Предыдущий слайд">←</button>
+          <span class="slider-counter" data-slider-counter>1 / 3</span>
+          <button class="slider-btn" type="button" data-slider-next aria-label="Следующий слайд">→</button>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section tabs-section" id="gallery">
+      <div class="container" data-tabs>
+        <div class="tabs-nav" role="tablist" aria-label="Разделы галереи">
+          <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-tab="flowers">Цветы</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="moss">Мхи и лишайники</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="ferns">Листья и папоротники</button>
+        </div>
+
+        <div class="tabs-content">
+          <div class="tab-panel" role="tabpanel" data-panel="flowers">
+            <div class="tabs-images-grid">
+              <div class="tab-image-item"><img src="image/2.1.png" alt="Пассифлора"><p>Пассифлора</p></div>
+              <div class="tab-image-item"><img src="image/2.2.png" alt="Протея"><p>Протея</p></div>
+              <div class="tab-image-item"><img src="image/2.3.png" alt="Бромелиевые"><p>Бромелиевых</p></div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" data-panel="moss" hidden>
+            <div class="tabs-images-grid">
+              <div class="tab-image-item"><img src="image/31.png" alt="Кладонии"><p>Кладонии</p></div>
+              <div class="tab-image-item"><img src="image/32.png" alt="Сфагнума"><p>Сфагнума</p></div>
+              <div class="tab-image-item"><img src="image/33.png" alt="Ягель"><p>Ягель</p></div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" data-panel="ferns" hidden>
+            <div class="tabs-images-grid">
+              <div class="tab-image-item"><img src="image/41.png" alt="Щитовник"><p>Щитовник</p></div>
+              <div class="tab-image-item"><img src="image/42.png" alt="Страусник"><p>Страусник</p></div>
+              <div class="tab-image-item"><img src="image/43.png" alt="Кочедыжник женский"><p>Кочедыжник женский</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section help-section" id="contacts">
+      <div class="container">
+        <h2 class="section-title">Помощь проекту</h2>
+        <p class="help-text">Равным образом, экономическая повестка сегодняшнего дня не дает нам иного выбора, кроме определения прогресса профессионального сообщества.</p>
+
+        <form class="help-form" data-form>
+          <input type="text" name="name" placeholder="Имя">
+          <input type="email" name="email" placeholder="Email">
+          <label>
+            <input type="checkbox" name="agreement">
+            Согласен с обработкой данных
+          </label>
+          <button class="button button--accent" type="submit">Отправить</button>
+          <p class="form-message" data-form-message aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+
+    <section class="section faq-section" id="about">
+      <div class="container">
+        <h2 class="section-title">FAQ</h2>
+
+        <div class="accordion" data-accordion>
+          <div class="accordion-item">
+            <button class="accordion-title" type="button" data-accordion-button aria-expanded="false">
+              Как с нами связаться? <span>+</span>
+            </button>
+            <div class="accordion-content" data-accordion-content hidden>
+              <p>Вы можете оставить заявку в форме выше или написать нам на почту.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-title" type="button" data-accordion-button aria-expanded="false">
+              Как приобрести экземпляры? <span>+</span>
+            </button>
+            <div class="accordion-content" data-accordion-content hidden>
+              <p>Большая часть коллекции доступна только для изучения.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-title" type="button" data-accordion-button aria-expanded="false">
+              История основания <span>+</span>
+            </button>
+            <div class="accordion-content" data-accordion-content hidden>
+              <p>Наша коллекция началась с небольшого гербария.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="socials">
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Twitter">TW</a>
+      </div>
+      <p class="copyright">f&b © 2020</p>
+    </div>
+  </footer>
+
+  <dialog class="modal" data-modal aria-labelledby="modal-title">
+    <button class="modal-close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+    <h2 id="modal-title">Подробнее об экспонате</h2>
+    <p>Здесь подробное описание выбранного природного артефакта из коллекции.</p>
+  </dialog>
+
+  <div class="cookies" data-cookies>
+    <p>Мы используем файлы cookie для улучшения работы сайта.</p>
+    <button class="button button--accent" type="button" data-cookies-accept>Принять</button>
+  </div>
+
+</body>
+</html>
