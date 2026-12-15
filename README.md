@@ -7,7 +7,7 @@
 ## Ссылки
 - **Опубликованный сайт (GitHub Pages):** [https://zaudalovam-lgtm.github.io/my-first-site/](https://zaudalovam-lgtm.github.io/my-first-site/)
 - **Репозиторий:** [https://github.com/zaudalovam-lgtm/my-first-site](https://github.com/zaudalovam-lgtm/my-first-site)
-
+- **Figma** [https://www.figma.com/design/GRTvxROaNkzBHdD2ZLpN0T/Untitled?node-id=0-1&t=fkewh4SEtX5b0InI-1]
 
 ## Реализованные компоненты
 1. **Слайдер карточек** — переключение групп карточек вперёд/назад, циклический переход, счётчик слайдов.
